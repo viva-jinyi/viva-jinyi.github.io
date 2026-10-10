@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POOPIEMATE 응가메이트</title>
+<meta name="robots" content="noindex, follow">
+<script>
+  // /poopiemate-website/… (예전 홈페이지 주소, 앱 카톡 초대에 쓰임) → poopiemate.com/… 같은 길로
+  var p = location.pathname;
+  var to = /^\/poopiemate-(website|legal)(\/|$)/.test(p)
+    ? 'https://poopiemate.com' + (p.replace(/^\/poopiemate-website/, '').replace(/^\/poopiemate-legal\/?.*$/, '/privacy/') || '/') + location.search + location.hash
+    : 'https://github.com/viva-jinyi';
+  location.replace(to);
+</script>
+</head>
+<body><p><a href="https://poopiemate.com/">poopiemate.com</a></p></body>
+</html>
